@@ -15,10 +15,7 @@
       padding: 24px 16px 60px;
     }
 
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-    }
+    .container { max-width: 760px; margin: 0 auto; }
 
     header {
       text-align: center;
@@ -27,16 +24,8 @@
       margin-bottom: 36px;
     }
 
-    header h1 {
-      font-size: 2rem;
-      color: #ff4081;
-      margin-bottom: 8px;
-    }
-
-    header p {
-      color: #888;
-      font-size: 0.9rem;
-    }
+    header h1 { font-size: 2rem; color: #ff4081; margin-bottom: 8px; }
+    header p { color: #888; font-size: 0.9rem; }
 
     h2 {
       color: #ff4081;
@@ -46,34 +35,41 @@
       border-bottom: 1px solid #1e1e3a;
     }
 
-    p, li {
-      font-size: 0.95rem;
-      color: #cccccc;
-      margin-bottom: 8px;
-    }
+    p, li { font-size: 0.95rem; color: #cccccc; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 8px; }
 
-    ul {
-      padding-left: 20px;
-      margin-bottom: 8px;
-    }
-
-    a {
-      color: #ff4081;
-      text-decoration: none;
-    }
-
+    a { color: #ff4081; text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    .badge-18 {
+    .alert-18 {
+      background: #1a0000;
+      border: 2px solid #ff1744;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    .alert-18 .badge {
       display: inline-block;
       background: #ff1744;
       color: #fff;
-      font-weight: bold;
-      font-size: 1rem;
-      padding: 4px 14px;
-      border-radius: 8px;
-      margin-bottom: 10px;
+      font-size: 2rem;
+      font-weight: 900;
+      padding: 8px 24px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      letter-spacing: 2px;
     }
+
+    .alert-18 h2 {
+      border: none;
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      color: #ff4444;
+    }
+
+    .alert-18 p { color: #ffaaaa; font-size: 0.95rem; margin: 0; }
 
     .card {
       background: #12122a;
@@ -102,75 +98,128 @@
     <p>Última actualización: 26 de noviembre de 2026</p>
   </header>
 
-  <div class="card">
-    <span class="badge-18">+18</span>
-    <p>Esta aplicación está destinada exclusivamente a personas mayores de 18 años. Contiene contenido para adultos y referencias al consumo de alcohol. Al usar la app confirmas que tienes la edad legal para consumir bebidas alcohólicas en tu país.</p>
+  <!-- ADVERTENCIA +18 DESTACADA -->
+  <div class="alert-18">
+    <div class="badge">+18</div>
+    <h2>Aplicación exclusiva para mayores de 18 años</h2>
+    <p>
+      <strong>Drink! Party Game</strong> está diseñada únicamente para personas mayores de 18 años de edad.
+      Contiene contenido para adultos, lenguaje explícito y referencias directas al consumo de bebidas alcohólicas.
+      Queda estrictamente prohibido el uso de esta aplicación por parte de menores de edad.
+      Al descargar o usar la app, el usuario declara y confirma ser mayor de 18 años
+      y tener la edad legal para consumir alcohol en su país de residencia.
+    </p>
   </div>
 
   <h2>1. Información general</h2>
   <p>
-    <strong>Drink! Party Game</strong> (en adelante "la App") es una aplicación de entretenimiento para adultos.
-    Esta política explica qué información recopilamos, cómo la usamos y cuáles son tus derechos.
+    <strong>Drink! Party Game</strong> es una aplicación de entretenimiento para adultos mayores de 18 años,
+    disponible en Google Play Store. Esta Política de Privacidad describe cómo tratamos la información
+    de los usuarios que acceden a nuestra aplicación.
   </p>
-  <p>Responsable: <strong>BaruMiranda</strong> · Contacto: <a href="mailto:developers.ai.25@gmail.com">developers.ai.25@gmail.com</a></p>
+  <p>Desarrollador: <strong>BaruMiranda</strong></p>
+  <p>Contacto: <a href="mailto:developers.ai.25@gmail.com">developers.ai.25@gmail.com</a></p>
 
-  <h2>2. Datos que recopilamos</h2>
-  <p>La App, por sí misma, <strong>no recopila ni almacena datos personales identificables</strong>. Sin embargo, los servicios de terceros integrados pueden recopilar información de forma automática:</p>
+  <h2>2. Restricción de edad</h2>
+  <div class="card">
+    <p>Esta aplicación está <strong>clasificada para mayores de 18 años</strong>. Contiene:</p>
+    <ul>
+      <li>Contenido temático relacionado con el consumo de alcohol.</li>
+      <li>Lenguaje y situaciones para adultos.</li>
+      <li>Juegos de entretenimiento que involucran bebidas alcohólicas.</li>
+    </ul>
+    <p style="margin-top:10px;">
+      No está permitido el uso de esta aplicación por menores de 18 años bajo ninguna circunstancia.
+      Si eres padre, madre o tutor y descubres que un menor ha accedido a esta app, contáctanos
+      inmediatamente en <a href="mailto:developers.ai.25@gmail.com">developers.ai.25@gmail.com</a>.
+    </p>
+  </div>
+
+  <h2>3. Datos que recopilamos</h2>
+  <p>
+    La aplicación <strong>no recopila ni almacena datos personales identificables</strong> directamente.
+    Los servicios de terceros integrados pueden recopilar información de forma automática:
+  </p>
   <ul>
-    <li><strong>Google AdMob</strong>: muestra anuncios y puede recopilar datos de uso del dispositivo, identificadores publicitarios y datos de ubicación aproximada para personalizar anuncios.</li>
-    <li><strong>Google Play Billing</strong>: gestiona las compras dentro de la app (suscripción Premium). Google procesa y almacena los datos de pago; nosotros solo recibimos confirmación del estado de la suscripción.</li>
+    <li>
+      <strong>Google AdMob:</strong> puede recopilar el identificador publicitario del dispositivo (GAID),
+      datos de uso, versión del sistema operativo y ubicación aproximada para mostrar anuncios relevantes.
+    </li>
+    <li>
+      <strong>Google Play Billing:</strong> gestiona las compras y suscripciones dentro de la app.
+      Google procesa los datos de pago; nosotros únicamente recibimos la confirmación del estado de la suscripción.
+    </li>
   </ul>
 
-  <h2>3. Uso de la información</h2>
-  <p>Los datos recopilados por los servicios de terceros se utilizan para:</p>
+  <h2>4. Uso de la información</h2>
+  <p>La información recopilada por los servicios de terceros se usa exclusivamente para:</p>
   <ul>
-    <li>Mostrar anuncios relevantes (AdMob).</li>
-    <li>Verificar el estado de tu suscripción Premium (Google Play Billing).</li>
-    <li>Mejorar el rendimiento y la estabilidad de la App.</li>
+    <li>Mostrar anuncios publicitarios a usuarios no Premium (AdMob).</li>
+    <li>Verificar y gestionar el estado de la suscripción Premium (Google Play Billing).</li>
+    <li>Mejorar el rendimiento y la experiencia de uso de la app.</li>
   </ul>
-  <p>No vendemos, cedemos ni compartimos tus datos con terceros fuera de los servicios mencionados.</p>
+  <p>No vendemos, cedemos ni compartimos datos con terceros fuera de los servicios mencionados.</p>
 
-  <h2>4. Publicidad (Google AdMob)</h2>
+  <h2>5. Publicidad (Google AdMob)</h2>
   <p>
-    Utilizamos Google AdMob para mostrar anuncios a usuarios no Premium. AdMob puede usar el identificador publicitario de tu dispositivo (GAID) para personalizar anuncios.
-    Puedes limitar la personalización de anuncios desde los ajustes de tu dispositivo Android: <em>Configuración → Google → Anuncios → Eliminar ID de publicidad</em>.
+    Mostramos anuncios a través de Google AdMob a usuarios sin suscripción Premium.
+    AdMob puede usar el identificador publicitario de tu dispositivo para personalizar anuncios.
+    Puedes limitar esto desde: <em>Ajustes del dispositivo → Google → Anuncios → Eliminar ID de publicidad</em>.
   </p>
-  <p>Política de privacidad de Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
-
-  <h2>5. Compras dentro de la app</h2>
   <p>
-    La App ofrece una suscripción Premium gestionada por Google Play Billing. Toda la información de pago es procesada exclusivamente por Google; nosotros no almacenamos ni tenemos acceso a tus datos bancarios o de tarjeta.
-  </p>
-
-  <h2>6. Almacenamiento local</h2>
-  <p>
-    La App guarda en el dispositivo información mínima necesaria para su funcionamiento: estado de vidas, preferencias de juego y estado de la suscripción. Estos datos no se envían a ningún servidor externo propio.
+    Política de privacidad de Google:
+    <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>
   </p>
 
-  <h2>7. Privacidad de menores</h2>
+  <h2>6. Compras dentro de la app</h2>
   <p>
-    La App está dirigida exclusivamente a mayores de 18 años y no recopila intencionadamente información de menores de edad. Si eres padre o tutor y crees que tu hijo ha usado la App, contáctanos para eliminar cualquier dato asociado.
+    Ofrecemos una suscripción Premium procesada por Google Play Billing.
+    No almacenamos ni accedemos a ningún dato bancario o de tarjeta de crédito del usuario.
+    Toda la información de pago es gestionada exclusivamente por Google.
   </p>
 
-  <h2>8. Tus derechos</h2>
-  <p>De acuerdo con la normativa aplicable, tienes derecho a:</p>
+  <h2>7. Almacenamiento local</h2>
+  <p>
+    La app guarda en el dispositivo información mínima para su funcionamiento:
+    número de vidas disponibles, preferencias de juego y estado de suscripción Premium.
+    Estos datos no se transmiten a servidores externos propios.
+  </p>
+
+  <h2>8. Protección de menores</h2>
+  <p>
+    Esta aplicación <strong>no está dirigida a menores de 18 años</strong> y no recopila
+    intencionadamente información de personas menores de edad.
+    Si tenemos conocimiento de que un menor ha proporcionado información personal,
+    tomaremos medidas inmediatas para eliminarla.
+    Contáctanos en <a href="mailto:developers.ai.25@gmail.com">developers.ai.25@gmail.com</a>
+    si tienes alguna inquietud al respecto.
+  </p>
+
+  <h2>9. Tus derechos</h2>
+  <p>Tienes derecho a:</p>
   <ul>
-    <li>Solicitar acceso a los datos que podamos tener sobre ti.</li>
+    <li>Solicitar acceso a los datos que tengamos sobre ti.</li>
     <li>Solicitar la eliminación o rectificación de dichos datos.</li>
     <li>Oponerte al tratamiento de tus datos para publicidad personalizada.</li>
   </ul>
-  <p>Para ejercer estos derechos, escríbenos a <a href="mailto:developers.ai.25@gmail.com">developers.ai.25@gmail.com</a>.</p>
+  <p>Escríbenos a <a href="mailto:developers.ai.25@gmail.com">developers.ai.25@gmail.com</a> para ejercer estos derechos.</p>
 
-  <h2>9. Cambios en esta política</h2>
+  <h2>10. Cambios en esta política</h2>
   <p>
-    Podemos actualizar esta política ocasionalmente. Publicaremos la nueva versión en esta misma página con la fecha de actualización. El uso continuado de la App tras los cambios implica la aceptación de la nueva política.
+    Podemos actualizar esta política ocasionalmente. La versión vigente siempre estará disponible
+    en esta página con la fecha de última actualización. El uso continuado de la app
+    implica la aceptación de los cambios.
   </p>
 
-  <h2>10. Contacto</h2>
-  <p>Si tienes preguntas sobre esta política, contáctanos en: <a href="mailto:developers.ai.25@gmail.com">developers.ai.25@gmail.com</a></p>
+  <h2>11. Contacto</h2>
+  <p>
+    Para cualquier consulta sobre esta política de privacidad:<br/>
+    <a href="mailto:developers.ai.25@gmail.com">developers.ai.25@gmail.com</a>
+  </p>
 
   <footer>
     <p>© 2026 BaruMiranda · Drink! Party Game · Todos los derechos reservados</p>
+    <p style="margin-top:6px;">Esta app es exclusiva para mayores de 18 años.</p>
   </footer>
 
 </div>
